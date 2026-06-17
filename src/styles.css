@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  background: #f4f7fc;
+  color: #1a2c3e;
+  line-height: 1.5;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+h1, h2 {
+  color: #0f3b5c;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+/* ===== LISTA DE CLIENTES ===== */
+.client-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.client-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.client-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border-color: #80cbc4;
+}
+
+.client-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0f3b5c;
+  margin-bottom: 0.75rem;
+}
+
+.client-info {
+  color: #4a627a;
+  font-size: 0.9rem;
+  margin: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.client-info span:first-child {
+  font-weight: 600;
+  color: #1e4a6e;
+}
+
+/* ===== DETALLE DEL CLIENTE ===== */
+.detail-card {
+  background: #f9fbfd;
+  border-radius: 28px;
+  padding: 2rem;
+  border: 1px solid #e0edf5;
+}
+
+.detail-field {
+  margin: 1rem 0;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e2edf2;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.detail-label {
+  font-weight: 700;
+  width: 130px;
+  color: #1f5e8c;
+}
+
+.detail-value {
+  flex: 1;
+  color: #1f3b4c;
+}
+
+/* ===== BOTONES ===== */
+.btn {
+  display: inline-block;
+  background: #1f6392;
+  color: white;
+  padding: 0.6rem 1.4rem;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-secondary {
+  background: #e2e8f0;
+  color: #1f3b4c;
+}
+
+.btn-secondary:hover {
+  background: #cbd5e1;
+}
+
+.btn:hover {
+  background: #104d72;
+}
+
+.btn-primary {
+  background: #2c7a6e;
+}
+
+.btn-primary:hover {
+  background: #1e5a50;
+}
+
+.back-link {
+  margin-top: 2rem;
+  display: inline-block;
+}
+
+/* ===== FORMULARIO ===== */
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #1f4e6e;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 16px;
+  border: 1px solid #cbdde6;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2c7a6e;
+  box-shadow: 0 0 0 3px rgba(44, 122, 110, 0.2);
+}
+
+.error {
+  color: #c73e3e;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  background: #ffe6e6;
+  padding: 0.4rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+
+.btn-danger {
+  background: #c73e3e;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #a12b2b;
+}
+
+.client-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: stretch;
+}
+
+.client-card-wrapper .btn {
+  width: 100%;
+  text-align: center;
+}
